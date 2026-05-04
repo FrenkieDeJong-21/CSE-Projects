@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ShopX</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">ShopX</div>
+
+  <input type="text" id="search" placeholder="Search products...">
+  <div id="suggestions" class="suggestions"></div>
+
+  <button onclick="logout()">Logout</button>
+</header>
+
+<main id="productList" class="grid"></main>
+
+<script src="firebase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2 id="name"></h2>
+<img id="mainImg" width="300">
+<div id="thumbs"></div>
+<p id="price"></p>
+
+<button onclick="buyNow()">Buy Now</button>
+
+<h3>Reviews</h3>
+<input id="rating" type="number" min="1" max="5">
+<textarea id="review"></textarea>
+<button onclick="addReview()">Submit</button>
+
+<div id="reviewsList"></div>
+
+<script src="product.js"></script>
+</body>
+</html>
