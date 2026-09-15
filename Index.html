@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Golden Eagles | Delivery Across India</title>
+
+    <!-- ONLY CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            🦅
+            <div>
+                <h1>Golden Eagles</h1>
+                <p>Delivering Across India</p>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+            <button id="searchButton">
+                Search
+            </button>
+        </div>
+
+        <div class="header-buttons">
+            <button id="loginButton">
+                Login
+            </button>
+
+            <button id="cartButton">
+                🛒 Cart
+                <span id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#tracking">Track Order</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+
+            <div class="hero-text">
+
+                <h2>
+                    Your Goods.
+                    <span>Our Wings.</span>
+                </h2>
+
+                <p>
+                    Golden Eagles transports goods and purchases
+                    safely and reliably across India.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button id="shopButton" class="gold-button">
+                        Shop Now
+                    </button>
+
+                    <button id="deliveryButton" class="dark-button">
+                        Send a Package
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="hero-eagle">
+                🦅
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features">
+
+            <div class="feature">
+                <div>🚚</div>
+                <h3>Pan-India Delivery</h3>
+                <p>Delivering across India.</p>
+            </div>
+
+            <div class="feature">
+                <div>⚡</div>
+                <h3>Fast Delivery</h3>
+                <p>Quick and dependable service.</p>
+            </div>
+
+            <div class="feature">
+                <div>🔒</div>
+                <h3>Safe & Secure</h3>
+                <p>Your goods are handled carefully.</p>
+            </div>
+
+            <div class="feature">
+                <div>📦</div>
+                <h3>Easy Tracking</h3>
+                <p>Track your package anytime.</p>
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+        <section id="categories" class="section">
+
+            <div class="section-title">
+                <h2>Shop By Category</h2>
+                <p>Find products you need.</p>
+            </div>
+
+            <div class="categories">
+
+                <button class="category" data-category="Electronics">
+                    📱
+                    <strong>Electronics</strong>
+                </button>
+
+                <button class="category" data-category="Fashion">
+                    👕
+                    <strong>Fashion</strong>
+                </button>
+
+                <button class="category" data-category="Home">
+                    🏠
+                    <strong>Home & Kitchen</strong>
+                </button>
+
+                <button class="category" data-category="Grocery">
+                    🛒
+                    <strong>Grocery</strong>
+                </button>
+
+                <button class="category" data-category="Books">
+                    📚
+                    <strong>Books</strong>
+                </button>
+
+                <button class="category" data-category="Sports">
+                    🏏
+                    <strong>Sports</strong>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTS -->
+        <section id="products" class="section products-section">
+
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p id="productMessage">
+                    Explore products available through Golden Eagles.
+                </p>
+            </div>
+
+            <div id="productContainer" class="products">
+
+
+                <article
+                    class="product"
+                    data-category="Electronics"
+                    data-name="Wireless Headphones"
+                >
+
+                    <div class="product-picture">
+                        🎧
+                    </div>
+
+                    <div class="product-details">
+
+                        <small>Electronics</small>
+
+                        <h3>Wireless Headphones</h3>
+
+                        <p class="rating">
+                            ⭐⭐⭐⭐☆ (124)
+                        </p>
+
+                        <h4>₹1,499</h4>
+
+                        <p class="free-delivery">
+                            🚚 Free delivery
+                        </p>
+
+                        <button
+                            class="add-cart"
+                            data-name="Wireless Headphones"
+                            data-price="1499"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="product"
+                    data-category="Electronics"
+                    data-name="Smartphone"
+                >
+
+                    <div class="product-picture">
+                        📱
+                    </div>
+
+                    <div class="product-details">
+
+                        <small>Electronics</small>
+
+                        <h3>Smartphone</h3>
+
+                        <p class="rating">
+                            ⭐⭐⭐⭐⭐ (356)
+                        </p>
+
+                        <h4>₹14,999</h4>
+
+                        <p class="free-delivery">
+                            🚚 Delivery available
+                        </p>
+
+                        <button
+                            class="add-cart"
+                            data-name="Smartphone"
+                            data-price="14999"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="product"
+                    data-category="Fashion"
+                    data-name="Running Shoes"
+                >
+
+                    <div class="product-picture">
+                        👟
+                    </div>
+
+                    <div class="product-details">
+
+                        <small>Fashion</small>
+
+                        <h3>Running Shoes</h3>
+
+                        <p class="rating">
+                            ⭐⭐⭐⭐☆ (89)
+                        </p>
+
+                        <h4>₹2,299</h4>
+
+                        <p class="free-delivery">
+                            🚚 Free delivery
+                        </p>
+
+                        <button
+                            class="add-cart"
+                            data-name="Running Shoes"
+                            data-price="2299"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="product"
+                    data-category="Home"
+                    data-name="Kitchen Cookware Set"
+                >
+
+                    <div class="product-picture">
+                        🍳
+                    </div>
+
+                    <div class="product-details">
+
+                        <small>Home & Kitchen</small>
+
+                        <h3>Kitchen Cookware Set</h3>
+
+                        <p class="rating">
+                            ⭐⭐⭐⭐⭐ (211)
+                        </p>
+
+                        <h4>₹3,499</h4>
+
+                        <p class="free-delivery">
+                            🚚 Delivery available
+                        </p>
+
+                        <button
+                            class="add-cart"
+                            data-name="Kitchen Cookware Set"
+                            data-price="3499"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="product"
+                    data-category="Books"
+                    data-name="Business Finance Book"
+                >
+
+                    <div class="product-picture">
+                        📖
+                    </div>
+
+                    <div class="product-details">
+
+                        <small>Books</small>
+
+                        <h3>Business & Finance Book</h3>
+
+                        <p class="rating">
+                            ⭐⭐⭐⭐☆ (72)
+                        </p>
+
+                        <h4>₹599</h4>
+
+                        <p class="free-delivery">
+                            🚚 Free delivery
+                        </p>
+
+                        <button
+                            class="add-cart"
+                            data-name="Business & Finance Book"
+                            data-price="599"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="product"
+                    data-category="Sports"
+                    data-name="Cricket Bat"
+                >
+
+                    <div class="product-picture">
+                        🏏
+                    </div>
+
+                    <div class="product-details">
+
+                        <small>Sports</small>
+
+                        <h3>Cricket Bat</h3>
+
+                        <p class="rating">
+                            ⭐⭐⭐⭐⭐ (146)
+                        </p>
+
+                        <h4>₹1,999</h4>
+
+                        <p class="free-delivery">
+                            🚚 Delivery available
+                        </p>
+
+                        <button
+                            class="add-cart"
+                            data-name="Cricket Bat"
+                            data-price="1999"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- DELIVERY -->
+        <section id="delivery" class="delivery-section">
+
+            <div>
+
+                <h2>Need Something Delivered?</h2>
+
+                <p>
+                    Golden Eagles can transport your goods and
+                    purchases anywhere across India.
+                </p>
+
+                <button id="requestDelivery" class="gold-button">
+                    Request a Delivery
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRACKING -->
+        <section id="tracking" class="tracking">
+
+            <div class="tracking-box">
+
+                <h2>Track Your Order</h2>
+
+                <p>
+                    Enter your Golden Eagles tracking number.
+                </p>
+
+                <div class="tracking-form">
+
+                    <input
+                        type="text"
+                        id="trackingInput"
+                        placeholder="Example: GE123456789"
+                    >
+
+                    <button id="trackingButton">
+                        Track
+                    </button>
+
+                </div>
+
+                <div id="trackingResult"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="section about">
+
+            <div class="about-text">
+
+                <h2>About Golden Eagles</h2>
+
+                <p>
+                    Golden Eagles is a delivery and transportation
+                    business dedicated to moving goods and purchases
+                    safely across India.
+                </p>
+
+                <p>
+                    Our goal is to provide customers and businesses
+                    with a simple, reliable and convenient delivery
+                    experience.
+                </p>
+
+            </div>
+
+            <div class="statistics">
+
+                <div>
+                    <strong>28+</strong>
+                    <span>States & UTs</span>
+                </div>
+
+                <div>
+                    <strong>24/7</strong>
+                    <span>Support</span>
+                </div>
+
+                <div>
+                    <strong>100%</strong>
+                    <span>Commitment</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact">
+
+            <div class="section-title">
+
+                <h2>Contact Us</h2>
+
+                <p>
+                    Have a question? Get in touch with Golden Eagles.
+                </p>
+
+            </div>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="contactEmail"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="contactPhone"
+                    placeholder="Your Phone Number"
+                    required
+                >
+
+                <textarea
+                    id="contactMessage"
+                    placeholder="Your Message"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button
+                    type="submit"
+                    class="gold-button"
+                >
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h2>🦅 Golden Eagles</h2>
+                <p>
+                    Transporting goods and purchases across India.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#delivery">Delivery</a>
+                <a href="#tracking">Track Order</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+
+                <p>Goods Transportation</p>
+                <p>Product Delivery</p>
+                <p>Pan-India Delivery</p>
+                <p>Order Tracking</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Golden Eagles. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- CART MODAL -->
+    <div id="cartModal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" data-close="cartModal">
+                ×
+            </button>
+
+            <h2>Your Cart</h2>
+
+            <div id="cartItems"></div>
+
+            <div class="cart-total">
+                Total: ₹<span id="cartTotal">0</span>
+            </div>
+
+            <button
+                id="checkoutButton"
+                class="gold-button"
+            >
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- LOGIN MODAL -->
+    <div id="loginModal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" data-close="loginModal">
+                ×
+            </button>
+
+            <h2>Login</h2>
+
+            <form id="loginForm">
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Password"
+                    required
+                >
+
+                <button
+                    type="submit"
+                    class="gold-button"
+                >
+                    Login
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- DELIVERY MODAL -->
+    <div id="deliveryModal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" data-close="deliveryModal">
+                ×
+            </button>
+
+            <h2>Request a Delivery</h2>
+
+            <form id="deliveryForm">
+
+                <input
+                    type="text"
+                    id="senderName"
+                    placeholder="Sender Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="senderPhone"
+                    placeholder="Sender Phone"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="pickupLocation"
+                    placeholder="Pickup Location"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="deliveryLocation"
+                    placeholder="Delivery Location"
+                    required
+                >
+
+                <textarea
+                    id="goodsDescription"
+                    placeholder="Description of Goods"
+                    required
+                ></textarea>
+
+                <button
+                    type="submit"
+                    class="gold-button"
+                >
+                    Submit Request
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- ONLY JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+</html>
